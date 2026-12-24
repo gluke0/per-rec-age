@@ -357,6 +357,13 @@ footer {
   .back-to-top { right:18px; bottom:18px; }
 }
 
+/* touch devices: no sticky hover lift/shine after a tap */
+@media (hover:none) {
+  .recipe-card:hover { transform:none; }
+  .recipe-card:hover::before { transform:translateX(-130%) skewX(-8deg); opacity:0; }
+  .recipe-card:hover .recipe-img img { transform:none; }
+}
+
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
   html { scroll-behavior:auto; }
