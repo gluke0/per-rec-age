@@ -30,6 +30,10 @@ export default {
             let haystack = normalize(title + ' ' + (card.getAttribute('data-recipe') || ''));
             card.classList.toggle('hidden', !tokens.every(token => haystack.includes(token)));
          });
+         // hide category sections left with no matching recipes
+         document.querySelectorAll('main.main-wrapper > section[id]').forEach(section =>{
+            section.classList.toggle('hidden', !section.querySelector('.recipe-card:not(.hidden)'));
+         });
       },
       clearSearch(){
          let searchInput = document.getElementById('searchInput');
