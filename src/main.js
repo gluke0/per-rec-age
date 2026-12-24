@@ -1,5 +1,4 @@
 import { createApp } from 'vue'
-import html2canvas from 'html2canvas';
 import 'remixicon/fonts/remixicon.css';
 import App from './App.vue'
 createApp(App).mount('#app')
@@ -99,47 +98,49 @@ document.querySelectorAll('.share-btn').forEach(button =>{
         const title = (recipeCard.querySelector('.recipe-title h3')?.textContent || 'ricetta').trim();
         const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'ricetta';
 
-        const capture = () => {
-            // lazy-loaded photo may still be in flight: wait for it, else the
-            // shared image captures an empty image box
-            const img = recipeCard.querySelector('.recipe-img img');
-            const imgReady = (!img || img.complete)
-                ? Promise.resolve()
-                : new Promise(resolve => {
-                    img.addEventListener('load', resolve, { once: true });
-                    img.addEventListener('error', resolve, { once: true });
-                  });
-            Promise.all([document.fonts.ready, imgReady]).then(() =>{
-                html2canvas(recipeCard, {
-                    scale: 5,
-                    useCORS: true
-                }).then(canvas =>{
-                    canvas.toBlob(blob =>{
-                        if (!blob) return;
-                        const file = new File([blob], `${slug}.png`, { type: 'image/png' });
-                        if (navigator.canShare && navigator.canShare({ files: [file] })) {
-                            navigator.share({ files: [file], title }).catch(() =>{});
-                        } else {
-                            const link = document.createElement('a');
-                            link.href = URL.createObjectURL(blob);
-                            link.download = `${slug}.png`;
-                            document.body.appendChild(link);
-                            link.click();
-                            link.remove();
-                            setTimeout(() => URL.revokeObjectURL(link.href), 4000);
-                        }
-                    }, 'image/png');
-                }).catch(error =>{
-                    console.error('Error generating image:', error);
-                }).finally(() =>{
-                    delete button.dataset.capturing;
-                    hiddenDuringCapture.forEach(el => el.style.display = '');
-                    if (!wasExpanded) {
-                        recipeCard.classList.remove('expand');
-                        recipeCard.querySelectorAll('.recipe-process, .cook-details').forEach(el => el.classList.add('hidden'));
+        const capture = async () => {
+            try {
+                // lazy-loaded photo may still be in flight: wait for it, else the
+                // shared image captures an empty image box
+                const img = recipeCard.querySelector('.recipe-img img');
+                const imgReady = (!img || img.complete)
+                    ? Promise.resolve()
+                    : new Promise(resolve => {
+                        img.addEventListener('load', resolve, { once: true });
+                        img.addEventListener('error', resolve, { once: true });
+                      });
+                // html2canvas is heavy: load it on first share tap, not upfront
+                const [{ default: html2canvas }] = await Promise.all([
+                    import('html2canvas'),
+                    document.fonts.ready,
+                    imgReady
+                ]);
+                const canvas = await html2canvas(recipeCard, { scale: 5, useCORS: true });
+                canvas.toBlob(blob =>{
+                    if (!blob) return;
+                    const file = new File([blob], `${slug}.png`, { type: 'image/png' });
+                    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                        navigator.share({ files: [file], title }).catch(() =>{});
+                    } else {
+                        const link = document.createElement('a');
+                        link.href = URL.createObjectURL(blob);
+                        link.download = `${slug}.png`;
+                        document.body.appendChild(link);
+                        link.click();
+                        link.remove();
+                        setTimeout(() => URL.revokeObjectURL(link.href), 4000);
                     }
-                });
-            });
+                }, 'image/png');
+            } catch (error) {
+                console.error('Error generating image:', error);
+            } finally {
+                delete button.dataset.capturing;
+                hiddenDuringCapture.forEach(el => el.style.display = '');
+                if (!wasExpanded) {
+                    recipeCard.classList.remove('expand');
+                    recipeCard.querySelectorAll('.recipe-process, .cook-details').forEach(el => el.classList.add('hidden'));
+                }
+            }
         };
 
         // let the expand animation finish so the capture is not mid-transition
