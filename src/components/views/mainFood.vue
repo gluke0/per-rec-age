@@ -63,9 +63,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
         
         <!-- mozzarella in carrozza ad aria -->
@@ -117,9 +117,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- pollo saporito paz -->
@@ -164,9 +164,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- salame di tonno -->
@@ -209,9 +209,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div> -->
 
         <!-- salmone saporito in padella -->
@@ -257,9 +257,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- tonno teriyaki -->
@@ -301,9 +301,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
       </div>

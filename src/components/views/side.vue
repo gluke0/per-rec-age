@@ -65,9 +65,9 @@
               </div>  
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- polenta croccante -->
@@ -105,9 +105,9 @@
               </div> 
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- pomodorini confit -->
@@ -154,9 +154,9 @@
               </div> 
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
         
         <!-- radicchio al forno -->
@@ -199,9 +199,9 @@
               </div> 
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
       </div>

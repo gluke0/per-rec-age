@@ -58,9 +58,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div> -->
 
         <!-- crostata fausta -->
@@ -106,9 +106,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div> -->
 
         <!-- gelato datteri -->
@@ -150,9 +150,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- mela cc -->
@@ -194,9 +194,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- mela frutta secca -->
@@ -243,9 +243,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- sbrisolona vegana -->
@@ -297,9 +297,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- sigari di pasta fillo -->
@@ -345,9 +345,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- tiramisu -->
@@ -383,9 +383,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div> -->
 
         <!-- torta al cocco -->
@@ -433,9 +433,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- torta di cioccolato -->
@@ -482,9 +482,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- torta di rose -->
@@ -531,9 +531,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div> -->
          
         <!-- torta mars -->
@@ -573,9 +573,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- torta sbrisolona -->
@@ -626,9 +626,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
       </div>

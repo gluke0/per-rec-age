@@ -55,9 +55,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- patè di vitello -->
@@ -111,9 +111,9 @@
               </div> 
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- dischi sfoglia cipolla -->
@@ -161,9 +161,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- uovo fondente -->
@@ -204,9 +204,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
       </div>

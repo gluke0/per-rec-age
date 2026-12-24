@@ -51,6 +51,7 @@ document.querySelectorAll('.recipe-card').forEach(card =>{
     card.addEventListener('click', (e) => {
         if (!e.target.closest('.open-recipe') && !e.target.closest('.share-btn')){
             card.classList.add('expand');
+            card.querySelector('.open-recipe')?.setAttribute('aria-expanded', 'true');
             let arrowExpand = card.querySelector('.open-recipe i');
             if (arrowExpand) {
                 arrowExpand.classList.remove('ri-arrow-down-wide-line');
@@ -66,6 +67,7 @@ document.querySelectorAll('.recipe-card').forEach(card =>{
     let openRecipeBtn = card.querySelector('.open-recipe');
     if (openRecipeBtn) openRecipeBtn.addEventListener('click', () =>{
         card.classList.toggle('expand');
+        openRecipeBtn.setAttribute('aria-expanded', card.classList.contains('expand'));
         let arrowExpand = card.querySelector('.open-recipe i');
         if (arrowExpand){
             arrowExpand.classList.toggle('ri-arrow-down-wide-line');

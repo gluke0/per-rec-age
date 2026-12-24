@@ -66,9 +66,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- lasagne al pesto -->
@@ -117,9 +117,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- pasta con bottarga -->
@@ -164,9 +164,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
         <!-- pasta gbp -->
@@ -210,9 +210,9 @@
               </div>
             </div>
           </div>
-          <div class="open-recipe">
+          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
             <i class="ri-arrow-down-wide-line"></i>
-          </div>
+          </button>
         </div>
 
       </div>
