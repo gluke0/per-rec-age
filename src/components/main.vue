@@ -27,7 +27,8 @@ export default {
                return;
             }
             let title = card.querySelector('.recipe-title h3')?.textContent || '';
-            let haystack = normalize(title + ' ' + (card.getAttribute('data-recipe') || ''));
+            let ingredients = card.querySelector('.recipe-ingredients')?.textContent || '';
+            let haystack = normalize(title + ' ' + (card.getAttribute('data-recipe') || '') + ' ' + ingredients);
             card.classList.toggle('hidden', !tokens.every(token => haystack.includes(token)));
          });
          // hide category sections left with no matching recipes
