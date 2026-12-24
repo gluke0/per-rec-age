@@ -65,7 +65,3 @@ export default {
       <BackToTop></BackToTop>
    </main>
 </template>
-
-<style lang="scss">
-   @use '../style/main.scss';
-</style>

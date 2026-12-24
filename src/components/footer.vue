@@ -14,7 +14,3 @@ export default{
 <template>
    
 </template>
-
-<style lang="scss">
-@use '../style/main.scss';
-</style>
