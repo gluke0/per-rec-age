@@ -344,6 +344,7 @@ footer {
 }
 @media (max-width:600px) {
   .site-header { top:8px; border-radius:22px; }
+  section { scroll-margin-top:140px; }
   .header-inner { flex-wrap:wrap; }
   .brand { width:100%; }
   .menu { width:100%; justify-content:flex-start; flex-wrap:wrap; }
