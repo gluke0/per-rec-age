@@ -67,8 +67,10 @@ document.querySelectorAll('.recipe-card').forEach(card =>{
 document.querySelectorAll('.share-btn').forEach(button =>{
     button.addEventListener('click', (e) => {
         e.stopPropagation();
+        if (button.dataset.capturing) return;
         const recipeCard = e.target.closest('.recipe-card');
         if (!recipeCard) return;
+        button.dataset.capturing = 'true';
 
         // capture the whole recipe: expand collapsed cards temporarily
         const wasExpanded = recipeCard.classList.contains('expand');
@@ -89,6 +91,7 @@ document.querySelectorAll('.share-btn').forEach(button =>{
                     useCORS: true
                 }).then(canvas =>{
                     canvas.toBlob(blob =>{
+                        if (!blob) return;
                         const file = new File([blob], `${slug}.png`, { type: 'image/png' });
                         if (navigator.canShare && navigator.canShare({ files: [file] })) {
                             navigator.share({ files: [file], title }).catch(() =>{});
@@ -105,6 +108,7 @@ document.querySelectorAll('.share-btn').forEach(button =>{
                 }).catch(error =>{
                     console.error('Error generating image:', error);
                 }).finally(() =>{
+                    delete button.dataset.capturing;
                     hiddenDuringCapture.forEach(el => el.style.display = '');
                     if (!wasExpanded) {
                         recipeCard.classList.remove('expand');
