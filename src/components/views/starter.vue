@@ -27,7 +27,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/starter/antipasto-rosso.png" alt="Antipasto Rosso">
+              <img src="../../assets/food/starter/antipasto-rosso.png" alt="Antipasto Rosso" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-f inf-r-mar">P</span>
@@ -68,7 +68,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/starter/pate-vitello.png" alt="Patè Di Vitello">
+              <img src="../../assets/food/starter/pate-vitello.png" alt="Patè Di Vitello" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-m inf-r-mar">C</span>
@@ -124,7 +124,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/starter/tartetatin-cipolla.png" alt="Tarte Tatin Cipolla">
+              <img src="../../assets/food/starter/tartetatin-cipolla.png" alt="Tarte Tatin Cipolla" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -174,7 +174,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/starter/uovo-fondente.png" alt="Uovo Fondente">
+              <img src="../../assets/food/starter/uovo-fondente.png" alt="Uovo Fondente" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>

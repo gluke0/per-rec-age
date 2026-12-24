@@ -27,7 +27,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/first/insalata-farro.png" alt="Insalata Di Farro">
+              <img src="../../assets/food/first/insalata-farro.png" alt="Insalata Di Farro" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-f inf-r-mar">P</span>
@@ -79,7 +79,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/first/lasagne-pesto.png" alt="Lasagne Al Pesto">
+              <img src="../../assets/food/first/lasagne-pesto.png" alt="Lasagne Al Pesto" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -130,7 +130,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/first/pasta-bottarga.png" alt="Pasta Con Bottarga">
+              <img src="../../assets/food/first/pasta-bottarga.png" alt="Pasta Con Bottarga" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-f inf-r-mar">P</span>
@@ -177,7 +177,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/first/pasta-gbp.png" alt="Pasta GBP">
+              <img src="../../assets/food/first/pasta-gbp.png" alt="Pasta GBP" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
