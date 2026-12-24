@@ -30,6 +30,21 @@ closeX.addEventListener('click', function(){
         infoDiv.classList.add('hidden');
     }
 });
+
+// close on outside click or Escape too
+document.addEventListener('click', function(e){
+    if (!infoDiv.classList.contains('hidden') && !e.target.closest('.info-div') && !e.target.closest('.info-nav')){
+        clearTimeout(autoClose);
+        infoDiv.classList.add('hidden');
+    }
+});
+
+document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && !infoDiv.classList.contains('hidden')){
+        clearTimeout(autoClose);
+        infoDiv.classList.add('hidden');
+    }
+});
 }
 
 // open and close a recipe
@@ -85,7 +100,16 @@ document.querySelectorAll('.share-btn').forEach(button =>{
         const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'ricetta';
 
         const capture = () => {
-            document.fonts.ready.then(() =>{
+            // lazy-loaded photo may still be in flight: wait for it, else the
+            // shared image captures an empty image box
+            const img = recipeCard.querySelector('.recipe-img img');
+            const imgReady = (!img || img.complete)
+                ? Promise.resolve()
+                : new Promise(resolve => {
+                    img.addEventListener('load', resolve, { once: true });
+                    img.addEventListener('error', resolve, { once: true });
+                  });
+            Promise.all([document.fonts.ready, imgReady]).then(() =>{
                 html2canvas(recipeCard, {
                     scale: 5,
                     useCORS: true
