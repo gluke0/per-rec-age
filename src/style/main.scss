@@ -137,10 +137,8 @@ img { -webkit-user-drag:none; }
 .info-elements>div:last-child { border-bottom:0; }
 
 /* ---------- search ---------- */
-main.main-wrapper { counter-reset:cheffy-sec; }
-main.main-wrapper>section[id] { counter-increment:cheffy-sec; }
 section { scroll-margin-top:110px; }
-.intro,.inputsearch,section>.part-container { max-width:1180px; margin-left:auto; margin-right:auto; }
+.inputsearch,section>.part-container { max-width:1180px; margin-left:auto; margin-right:auto; }
 .inputsearch { padding:34px 28px 56px; }
 .inputsearch label {
   display:block; margin:0 0 10px 6px; color:var(--muted);
