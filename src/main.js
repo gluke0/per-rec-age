@@ -3,6 +3,12 @@ import 'remixicon/fonts/remixicon.css';
 import App from './App.vue'
 createApp(App).mount('#app')
 
+// a photo that fails to load leaves the clean glass box, not a broken-image icon
+document.querySelectorAll('.recipe-img img').forEach(img =>{
+    if (img.complete && img.naturalWidth === 0) img.style.display = 'none';
+    img.addEventListener('error', () =>{ img.style.display = 'none'; });
+});
+
 // icon i for the info box
 let infoNavDiv = document.querySelector('.info-nav');
 let infoDiv = document.querySelector('.info-div');
