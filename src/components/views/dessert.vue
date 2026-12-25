@@ -211,7 +211,6 @@
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
-              <span class="leg-veg inf-r-mar">VEG</span>
               <span class="leg-af inf-r-mar">AF</span>
             </div>
             <div class="separator"></div>
