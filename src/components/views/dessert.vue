@@ -27,7 +27,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/crostata.png" alt="Crostata" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/crostata.webp" alt="Crostata" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -71,7 +71,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/crostata-2.png" alt="Crostata-2" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/crostata-2.webp" alt="Crostata-2" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -119,7 +119,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/gelato-datteri.png" alt="Gelato Ai Datteri" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/gelato-datteri.webp" alt="Gelato Ai Datteri" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -163,7 +163,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/mela-cc.png" alt="Mela CC" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/mela-cc.webp" alt="Mela CC" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -207,7 +207,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/mela-frutta-secca.png" alt="Mela Ripiena Di Frutta Secca" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/mela-frutta-secca.webp" alt="Mela Ripiena Di Frutta Secca" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -255,7 +255,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/sbrisolona-vegana.png" alt="Sbrisolona Vegana" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/sbrisolona-vegana.webp" alt="Sbrisolona Vegana" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -309,7 +309,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/sigari-pasta-fillo.png" alt="Sigari di Pasta Fillo" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/sigari-pasta-fillo.webp" alt="Sigari di Pasta Fillo" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -357,7 +357,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/tiramisu.png" alt="Tiramisu" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/tiramisu.webp" alt="Tiramisu" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -395,7 +395,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/torta-cocco.png" alt="Torta Al Cocco" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/torta-cocco.webp" alt="Torta Al Cocco" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -445,7 +445,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/torta-cioccolato.png" alt="Torta Al Cioccolato" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/torta-cioccolato.webp" alt="Torta Al Cioccolato" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -494,7 +494,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/torta-rose.png" alt="Torta Di Rose" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/torta-rose.webp" alt="Torta Di Rose" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -543,7 +543,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/torta-mars.png" alt="Torta Mars" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/torta-mars.webp" alt="Torta Mars" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -585,7 +585,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/dessert/torta-sbrisolona.png" alt="Torta Sbrisolona" loading="lazy" decoding="async">
+              <img src="../../assets/food/dessert/torta-sbrisolona.webp" alt="Torta Sbrisolona" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>

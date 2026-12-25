@@ -27,7 +27,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/side/pane-pita-libanese.png" alt="Pane Pita Libanese" loading="lazy" decoding="async">
+              <img src="../../assets/food/side/pane-pita-libanese.webp" alt="Pane Pita Libanese" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -78,7 +78,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/side/polenta-croccante.png" alt="Polenta Croccante" loading="lazy" decoding="async">
+              <img src="../../assets/food/side/polenta-croccante.webp" alt="Polenta Croccante" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -118,7 +118,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/side/pomodorini-confit.png" alt="Pomodorini Confit" loading="lazy" decoding="async">
+              <img src="../../assets/food/side/pomodorini-confit.webp" alt="Pomodorini Confit" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -167,7 +167,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/side/radicchio-forno.png" alt="Radicchio Forno" loading="lazy" decoding="async">
+              <img src="../../assets/food/side/radicchio-forno.webp" alt="Radicchio Forno" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>

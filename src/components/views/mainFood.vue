@@ -27,7 +27,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/mainfood/feta-pastafillo.png" alt="Feta Con Pasta Fillo" loading="lazy" decoding="async">
+              <img src="../../assets/food/mainfood/feta-pastafillo.webp" alt="Feta Con Pasta Fillo" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -76,7 +76,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/mainfood/mozzarella-carrozza.png" alt="Mozzarella In Carrozza" loading="lazy" decoding="async">
+              <img src="../../assets/food/mainfood/mozzarella-carrozza.webp" alt="Mozzarella In Carrozza" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-v inf-r-mar">V</span>
@@ -130,7 +130,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/mainfood/pollo-paz.png" alt="Pollo Saporito PAZ" loading="lazy" decoding="async">
+              <img src="../../assets/food/mainfood/pollo-paz.webp" alt="Pollo Saporito PAZ" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-m inf-r-mar">C</span>
@@ -177,7 +177,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/mainfood/salame-tonno.png" alt="Salame Di Tonno" loading="lazy" decoding="async">
+              <img src="../../assets/food/mainfood/salame-tonno.webp" alt="Salame Di Tonno" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-f inf-r-mar">P</span>
@@ -222,7 +222,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/mainfood/salmone-saporito.png" alt="Salmone Saporito In Padella" loading="lazy" decoding="async">
+              <img src="../../assets/food/mainfood/salmone-saporito.webp" alt="Salmone Saporito In Padella" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-f inf-r-mar">P</span>
@@ -270,7 +270,7 @@
           <div class="recipe-preview">
             <button class="share-btn" type="button" aria-label="Condividi la ricetta come immagine"><i class="ri-share-line" aria-hidden="true"></i></button>
             <div class="recipe-img">
-              <img src="../../assets/food/mainfood/tonno-teriyaki.png" alt="Tonno Teriyaki" loading="lazy" decoding="async">
+              <img src="../../assets/food/mainfood/tonno-teriyaki.webp" alt="Tonno Teriyaki" loading="lazy" decoding="async">
             </div>
             <div class="recipe-info-details">
               <span class="leg-f inf-r-mar">P</span>
