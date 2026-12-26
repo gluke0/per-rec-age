@@ -378,3 +378,12 @@ footer {
   text-align:center; color:var(--muted); font-size:16px;
   padding:6px 20px 64px; margin:0;
 }
+
+/* ---------- print: full recipes, no chrome ---------- */
+@media print {
+  .site-header, .inputsearch, .share-btn, .open-recipe, .back-to-top, footer { display:none !important; }
+  body { background:#fff; }
+  .recipe-card-wrapper { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .recipe-card { break-inside:avoid; box-shadow:none; }
+  .recipe-process.hidden, .cook-details.hidden { display:block !important; }
+}
