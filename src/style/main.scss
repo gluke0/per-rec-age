@@ -373,3 +373,8 @@ footer {
   *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
   html { scroll-behavior:auto; }
 }
+
+.no-results {
+  text-align:center; color:var(--muted); font-size:16px;
+  padding:6px 20px 64px; margin:0;
+}

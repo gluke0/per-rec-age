@@ -35,6 +35,8 @@ export default {
          document.querySelectorAll('main.main-wrapper > section[id]').forEach(section =>{
             section.classList.toggle('hidden', !section.querySelector('.recipe-card:not(.hidden)'));
          });
+         // explain an empty result instead of showing a blank page
+         document.getElementById('noResults')?.classList.toggle('hidden', !!document.querySelector('.recipe-card:not(.hidden)'));
       },
       clearSearch(){
          let searchInput = document.getElementById('searchInput');
@@ -58,6 +60,7 @@ export default {
             <button v-if="searchText" type="button" class="clear-search-btn" @click="clearSearch" aria-label="Cancella ricerca">✕</button>
          </div>
       </div>
+      <p class="no-results hidden" id="noResults" role="status">Nessuna ricetta trovata. Prova con un ingrediente o un nome diverso.</p>
       <Starter></Starter>
       <First></First>
       <MainFood></MainFood>
