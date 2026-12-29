@@ -449,3 +449,12 @@ footer {
 :root[data-theme="dark"] .theme-toggle .ri-sun-line { display:block; }
 :root[data-theme="dark"] .theme-toggle .ri-moon-line { display:none; }
 @media (max-width:600px) { .theme-toggle { margin-left:auto; } }
+
+/* dark polish: deeper glass, header stays readable over bright cards */
+:root[data-theme="dark"] {
+  --glass-a:.13;
+  .site-header, .info-div {
+    background:linear-gradient(135deg, rgba(40,27,17,.78), rgba(40,27,17,.62));
+  }
+  .inputsearch input::placeholder { color:var(--muted); }
+}
