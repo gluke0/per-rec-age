@@ -458,3 +458,10 @@ footer {
   }
   .inputsearch input::placeholder { color:var(--muted); }
 }
+
+/* dark: reflections read as smudges on dark glass — tone them right down */
+:root[data-theme="dark"] {
+  .recipe-card::after, .brand-mark::after { opacity:.22; }
+  .recipe-card::before { display:none; }
+  .recipe-img::after { opacity:.3; }
+}
