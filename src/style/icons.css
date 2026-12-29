@@ -1,0 +1,28 @@
+/* Remix Icon v4.9.1 subset: only the 10 icons Cheffy uses.
+   The full set was 154 kB of CSS + 189 kB woff2; this is a few kB.
+   To add an icon: get its codepoint from remixicon.css, re-run
+   python3 -m fontTools.subset on remixicon.ttf with the full unicode
+   list, add its class below. */
+@font-face {
+  font-family: "remixicon";
+  src: url("../assets/remixicon-subset.woff2") format("woff2");
+  font-display: swap;
+}
+
+[class^="ri-"], [class*=" ri-"] {
+  font-family: 'remixicon' !important;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ri-arrow-down-wide-line:before { content: "\f491"; }
+.ri-arrow-up-line:before { content: "\ea76"; }
+.ri-arrow-up-wide-line:before { content: "\f497"; }
+.ri-close-line:before { content: "\eb99"; }
+.ri-fire-line:before { content: "\ed33"; }
+.ri-fridge-line:before { content: "\ed98"; }
+.ri-information-line:before { content: "\ee59"; }
+.ri-lightbulb-ai-line:before { content: "\f61e"; }
+.ri-search-2-line:before { content: "\f0cd"; }
+.ri-share-line:before { content: "\f0fe"; }

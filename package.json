@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "html2canvas": "^1.4.1",
-    "remixicon": "^4.9.1",
     "vue": "^3.2.47"
   },
   "devDependencies": {
