@@ -36,22 +36,22 @@ export function initShare(){
                         document.fonts.ready,
                         imgReady
                     ]);
-                    const canvas = await html2canvas(recipeCard, { scale: 5, useCORS: true });
+                    const canvas = await html2canvas(recipeCard, { scale: 3, useCORS: true, backgroundColor: '#f6f0e3' });
                     canvas.toBlob(blob =>{
                         if (!blob) return;
-                        const file = new File([blob], `${slug}.png`, { type: 'image/png' });
+                        const file = new File([blob], `${slug}.jpg`, { type: 'image/jpeg' });
                         if (navigator.canShare && navigator.canShare({ files: [file] })) {
                             navigator.share({ files: [file], title }).catch(() =>{});
                         } else {
                             const link = document.createElement('a');
                             link.href = URL.createObjectURL(blob);
-                            link.download = `${slug}.png`;
+                            link.download = `${slug}.jpg`;
                             document.body.appendChild(link);
                             link.click();
                             link.remove();
                             setTimeout(() => URL.revokeObjectURL(link.href), 4000);
                         }
-                    }, 'image/png');
+                    }, 'image/jpeg', 0.88);
                 } catch (error) {
                     console.error('Error generating image:', error);
                 } finally {
