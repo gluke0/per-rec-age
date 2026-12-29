@@ -79,7 +79,7 @@ img { -webkit-user-drag:none; }
 
 /* ---------- glass material ---------- */
 @mixin glass($alpha:.52, $blur:22px) {
-  background:linear-gradient(135deg, rgba(var(--glass-rgb), calc(.78 * var(--glass-a))), rgba(255,255,255,$alpha) 55%, rgba(var(--glass-rgb), calc(.38 * var(--glass-a))));
+  background:linear-gradient(135deg, rgba(var(--glass-rgb), calc(.78 * var(--glass-a))), rgba(var(--glass-rgb), calc($alpha * var(--glass-a))) 55%, rgba(var(--glass-rgb), calc(.38 * var(--glass-a))));
   -webkit-backdrop-filter:blur($blur) saturate(170%);
   backdrop-filter:blur($blur) saturate(170%);
   border:1px solid var(--stroke);
