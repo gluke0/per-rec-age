@@ -13,7 +13,7 @@ export function initShare(){
             // capture the whole recipe: expand collapsed cards temporarily
             const wasExpanded = recipeCard.classList.contains('expand');
             if (!wasExpanded) setCardExpanded(recipeCard, true, false);
-            const hiddenDuringCapture = recipeCard.querySelectorAll('.share-btn, .open-recipe');
+            const hiddenDuringCapture = recipeCard.querySelectorAll('.share-btn, .open-recipe, .close-card-btn');
             hiddenDuringCapture.forEach(el => el.style.display = 'none');
 
             const title = (recipeCard.querySelector('.recipe-title h3')?.textContent || 'ricetta').trim();

@@ -24,8 +24,20 @@ export function initCards(){
     });
 
     document.querySelectorAll('.recipe-card').forEach(card =>{
+        // shrink button in the card's top-right corner, shown while expanded
+        let closeBtn = document.createElement('button');
+        closeBtn.type = 'button';
+        closeBtn.className = 'close-card-btn';
+        closeBtn.setAttribute('aria-label', 'Chiudi la ricetta');
+        closeBtn.innerHTML = '<i class="ri-close-line" aria-hidden="true"></i>';
+        closeBtn.addEventListener('click', (e) =>{
+            e.stopPropagation();
+            setCardExpanded(card, false);
+        });
+        card.appendChild(closeBtn);
+
         card.addEventListener('click', (e) => {
-            if (!e.target.closest('.open-recipe') && !e.target.closest('.share-btn')){
+            if (!e.target.closest('.open-recipe') && !e.target.closest('.share-btn') && !e.target.closest('.close-card-btn')){
                 setCardExpanded(card, true);
             }
         });
