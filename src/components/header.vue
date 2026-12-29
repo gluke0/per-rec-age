@@ -40,6 +40,10 @@ export default{
                <i class="ri-information-line"></i>
                <span>Legenda</span>
             </button>
+            <button class="theme-toggle" type="button" aria-label="Attiva tema scuro" title="Tema scuro">
+               <i class="ri-moon-line" aria-hidden="true"></i>
+               <i class="ri-sun-line" aria-hidden="true"></i>
+            </button>
          </nav>
          <div class="info-div hidden">
             <h3>Legenda alimentare</h3>
