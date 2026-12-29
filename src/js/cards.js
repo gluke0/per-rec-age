@@ -1,19 +1,13 @@
-// Open and close a recipe card.
-// syncChrome=false for the share capture's temporary expand: the arrow bar is
-// hidden then, so its icon and aria state must stay as the user left them.
+// Open and close a recipe card: click (or Enter/Space) opens, the ✕ in the
+// top-right corner closes.
+// syncChrome=false for the share capture's temporary expand: the ✕ is hidden
+// then, and aria state must stay as the user left it.
 export function setCardExpanded(card, expanded, syncChrome = true){
     card.classList.toggle('expand', expanded);
     card.querySelectorAll('.recipe-process, .cook-details').forEach(element =>{
         element.classList.toggle('hidden', !expanded);
     });
-    if (syncChrome){
-        card.querySelector('.open-recipe')?.setAttribute('aria-expanded', expanded);
-        let arrowExpand = card.querySelector('.open-recipe i');
-        if (arrowExpand){
-            arrowExpand.classList.toggle('ri-arrow-down-wide-line', !expanded);
-            arrowExpand.classList.toggle('ri-arrow-up-wide-line', expanded);
-        }
-    }
+    if (syncChrome) card.setAttribute('aria-expanded', expanded);
 }
 
 export function initCards(){
@@ -24,6 +18,9 @@ export function initCards(){
     });
 
     document.querySelectorAll('.recipe-card').forEach(card =>{
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('aria-expanded', 'false');
+
         // shrink button in the card's top-right corner, shown while expanded
         let closeBtn = document.createElement('button');
         closeBtn.type = 'button';
@@ -37,15 +34,17 @@ export function initCards(){
         card.appendChild(closeBtn);
 
         card.addEventListener('click', (e) => {
-            if (!e.target.closest('.open-recipe') && !e.target.closest('.share-btn') && !e.target.closest('.close-card-btn')){
+            if (!e.target.closest('.share-btn') && !e.target.closest('.close-card-btn')){
                 setCardExpanded(card, true);
             }
         });
 
-        // closing with arrows - prevent to close when copying text
-        let openRecipeBtn = card.querySelector('.open-recipe');
-        if (openRecipeBtn) openRecipeBtn.addEventListener('click', () =>{
-            setCardExpanded(card, !card.classList.contains('expand'));
+        card.addEventListener('keydown', (e) => {
+            if (e.target !== card) return;
+            if (e.key === 'Enter' || e.key === ' '){
+                e.preventDefault();
+                setCardExpanded(card, !card.classList.contains('expand'));
+            }
         });
     });
 }

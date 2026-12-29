@@ -63,9 +63,6 @@
               </div>
             </div>
           </div>
-          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
-            <i class="ri-arrow-down-wide-line"></i>
-          </button>
         </div>
         
         <!-- mozzarella in carrozza ad aria -->
@@ -117,9 +114,6 @@
               </div>
             </div>
           </div>
-          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
-            <i class="ri-arrow-down-wide-line"></i>
-          </button>
         </div>
 
         <!-- pollo saporito paz -->
@@ -164,9 +158,6 @@
               </div>
             </div>
           </div>
-          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
-            <i class="ri-arrow-down-wide-line"></i>
-          </button>
         </div>
 
         <!-- salame di tonno -->
@@ -209,9 +200,6 @@
               </div>
             </div>
           </div>
-          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
-            <i class="ri-arrow-down-wide-line"></i>
-          </button>
         </div> -->
 
         <!-- salmone saporito in padella -->
@@ -257,9 +245,6 @@
               </div>
             </div>
           </div>
-          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
-            <i class="ri-arrow-down-wide-line"></i>
-          </button>
         </div>
 
         <!-- tonno teriyaki -->
@@ -301,9 +286,6 @@
               </div>
             </div>
           </div>
-          <button type="button" class="open-recipe" aria-expanded="false" aria-label="Mostra o nascondi il procedimento">
-            <i class="ri-arrow-down-wide-line"></i>
-          </button>
         </div>
 
       </div>
