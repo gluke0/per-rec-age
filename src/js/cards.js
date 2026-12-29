@@ -47,4 +47,18 @@ export function initCards(){
             }
         });
     });
+
+    // clicking outside an expanded card closes it (Escape too)
+    document.addEventListener('click', (e) =>{
+        if (window.getSelection()?.toString()) return;
+        document.querySelectorAll('.recipe-card.expand').forEach(card =>{
+            if (!card.contains(e.target)) setCardExpanded(card, false);
+        });
+    });
+    document.addEventListener('keydown', (e) =>{
+        if (e.key !== 'Escape') return;
+        document.querySelectorAll('.recipe-card.expand').forEach(card =>{
+            setCardExpanded(card, false);
+        });
+    });
 }
