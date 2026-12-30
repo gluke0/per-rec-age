@@ -2,7 +2,7 @@
 // and is remembered. The inline script in index.html sets data-theme
 // before first paint; this wires the toggle and live system changes.
 const STORAGE_KEY = 'cheffy-theme';
-const BG = { light: '#f6f0e3', dark: '#17100a' };
+const BG = { light: '#f6f0e3', dark: '#101013' };
 
 function applyTheme(theme){
     document.documentElement.dataset.theme = theme;

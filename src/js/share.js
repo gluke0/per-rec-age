@@ -36,7 +36,7 @@ export function initShare(){
                         document.fonts.ready,
                         imgReady
                     ]);
-                    const canvas = await html2canvas(recipeCard, { scale: 3, useCORS: true, backgroundColor: document.documentElement.dataset.theme === 'dark' ? '#17100a' : '#f6f0e3' });
+                    const canvas = await html2canvas(recipeCard, { scale: 3, useCORS: true, backgroundColor: document.documentElement.dataset.theme === 'dark' ? '#101013' : '#f6f0e3' });
                     canvas.toBlob(blob =>{
                         if (!blob) return;
                         const file = new File([blob], `${slug}.jpg`, { type: 'image/jpeg' });

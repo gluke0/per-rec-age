@@ -27,17 +27,17 @@
 }
 
 @mixin dark-vars {
-  --bg:#17100a;
-  --ink:#f3e9d8;
-  --ink-rgb:243,233,216;
-  --tomato:#e86a3d;
-  --accent-text:#f08a5c;
-  --glass-rgb:255,238,219;
-  --glass-a:.2;
-  --stroke:rgba(255,238,219,.16);
+  --bg:#101013;
+  --ink:#f5f3ef;
+  --ink-rgb:245,243,239;
+  --tomato:#f0703f;
+  --accent-text:#ff8a5c;
+  --glass-rgb:255,255,255;
+  --glass-a:.16;
+  --stroke:rgba(255,255,255,.18);
   --warm:0,0,0;
   --shadow-rgb:0,0,0;
-  --glow-a:1.5;
+  --glow-a:1.2;
 }
 
 :root {
@@ -448,9 +448,8 @@ footer {
 
 /* dark polish: deeper glass, header stays readable over bright cards */
 :root[data-theme="dark"] {
-  --glass-a:.13;
   .site-header, .info-div {
-    background:linear-gradient(135deg, rgba(40,27,17,.78), rgba(40,27,17,.62));
+    background:linear-gradient(135deg, rgba(24,24,28,.8), rgba(24,24,28,.64));
   }
   .inputsearch input::placeholder { color:var(--muted); }
 }

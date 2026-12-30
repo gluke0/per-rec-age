@@ -12,7 +12,7 @@
         try { saved = localStorage.getItem('cheffy-theme'); } catch (e) {}
         var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
         document.documentElement.dataset.theme = theme;
-        if (theme === 'dark') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#17100a');
+        if (theme === 'dark') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#101013');
       })();
     </script>
     <meta property="og:type" content="website" />
