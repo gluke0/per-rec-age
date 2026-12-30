@@ -21,12 +21,14 @@ export function initTheme(){
 
     document.querySelector('.theme-toggle')?.addEventListener('click', () =>{
         const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-        localStorage.setItem(STORAGE_KEY, next);
+        try { localStorage.setItem(STORAGE_KEY, next); } catch (err) {}
         applyTheme(next);
     });
 
     // follow live system changes only while the user hasn't chosen
     window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) =>{
-        if (!localStorage.getItem(STORAGE_KEY)) applyTheme(e.matches ? 'dark' : 'light');
+        let saved = null;
+        try { saved = localStorage.getItem(STORAGE_KEY); } catch (err) {}
+        if (!saved) applyTheme(e.matches ? 'dark' : 'light');
     });
 }
