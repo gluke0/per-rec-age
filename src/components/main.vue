@@ -1,19 +1,17 @@
 <script>
-import Dessert from './views/dessert.vue';
-import First from './views/first.vue';
-import MainFood from './views/mainFood.vue';
-import Side from './views/side.vue';
-import Starter from './views/starter.vue';
 import BackToTop from './views/backToTop.vue';
+import RecipeCard from './RecipeCard.vue';
+import { sections } from '../data/recipes.js';
 
 export default {
    name: "Main",
    data() {
       return {
-         searchText: ''
+         searchText: '',
+         sections
       }
    },
-   components: { Starter, First, MainFood, Side, Dessert, BackToTop },
+   components: { RecipeCard, BackToTop },
    
    methods: {
       searchRecipes(){
@@ -61,11 +59,17 @@ export default {
          </div>
       </div>
       <p class="no-results hidden" id="noResults" role="status">Nessuna ricetta trovata. Prova con un ingrediente o un nome diverso.</p>
-      <Starter></Starter>
-      <First></First>
-      <MainFood></MainFood>
-      <Side></Side>
-      <Dessert></Dessert>
+      <section v-for="section in sections" :key="section.id" :id="section.id">
+         <div class="part-container">
+            <div class="part-container-header">
+               <h2>{{ section.label }}</h2>
+            </div>
+            <div class="recipe-card-wrapper">
+               <RecipeCard v-for="recipe in section.recipes.filter(r => !r.draft)"
+                           :key="recipe.title" :recipe="recipe" />
+            </div>
+         </div>
+      </section>
       <BackToTop></BackToTop>
    </main>
 </template>
