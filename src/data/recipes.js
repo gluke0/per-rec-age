@@ -67,7 +67,15 @@ export const sections = [
           },
           {
             "icon": "ri-lightbulb-ai-line",
-            "text": "Per facilitare la frullatura è possibile aggiungere un passaggio con il passaverdure. <br> <i class=\"ri-lightbulb-ai-line\"></i> A piacere coprire con gelatina una volta versato il patè. <br> <i class=\"ri-lightbulb-ai-line\"></i> Togliere dal frigorifero 30 minuti prima del consumo per facilitare l'estrazione dallo stampo."
+            "text": "Per facilitare la frullatura è possibile aggiungere un passaggio con il passaverdure."
+          },
+          {
+            "icon": "ri-lightbulb-ai-line",
+            "text": "A piacere coprire con gelatina una volta versato il patè."
+          },
+          {
+            "icon": "ri-lightbulb-ai-line",
+            "text": "Togliere dal frigorifero 30 minuti prima del consumo per facilitare l'estrazione dallo stampo."
           }
         ]
       },
