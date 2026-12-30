@@ -51,6 +51,7 @@ export function initCards(){
     // clicking outside an expanded card closes it (Escape too)
     document.addEventListener('click', (e) =>{
         if (window.getSelection()?.toString()) return;
+        if (e.target.closest('.site-header, .inputsearch')) return;
         document.querySelectorAll('.recipe-card.expand').forEach(card =>{
             if (!card.contains(e.target)) setCardExpanded(card, false);
         });
