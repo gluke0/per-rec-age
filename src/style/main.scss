@@ -18,8 +18,6 @@
   --glass-rgb:255,255,255;
   --glass-a:1;
   --glass-hi:rgba(var(--glass-rgb), calc(.8 * var(--glass-a)));
-  --glass:rgba(var(--glass-rgb), calc(.52 * var(--glass-a)));
-  --glass-lo:rgba(var(--glass-rgb), calc(.32 * var(--glass-a)));
   --stroke:rgba(var(--glass-rgb), calc(.8 * var(--glass-a)));
   --warm:146,74,32;
   --shadow-rgb:35,26,17;
@@ -402,11 +400,13 @@ footer {
 /* ---------- print: full recipes, no chrome ---------- */
 @media print {
   :root { @include light-vars; }
-  .site-header, .inputsearch, .share-btn, .back-to-top, footer { display:none !important; }
+  .site-header, .inputsearch, .share-btn, .back-to-top, footer, .no-results, .close-card-btn { display:none !important; }
   body { background:#fff; }
   .recipe-card-wrapper { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .recipe-card { break-inside:avoid; box-shadow:none; }
   .recipe-process.hidden, .cook-details.hidden { display:block !important; }
+  .separator:has(+ .recipe-process.hidden),
+  .recipe-process.hidden + .separator { display:block; }
 }
 
 /* shrink button, top-right corner of an expanded card */
@@ -420,17 +420,11 @@ footer {
 }
 .recipe-card.expand .close-card-btn { opacity:1; pointer-events:auto; transform:scale(1); visibility:visible; }
 .close-card-btn:hover { background:linear-gradient(135deg, var(--tomato), var(--tomato-deep)); color:#fff; border-color:rgba(255,255,255,.5); }
-@media print { .close-card-btn { display:none !important; } }
-
 /* no arrow bar: hide the separators around the collapsed sections,
    and give the card its bottom breathing room back */
 .recipe-preview { padding-bottom:8px; }
 .separator:has(+ .recipe-process.hidden),
 .recipe-process.hidden + .separator { display:none; }
-@media print {
-  .separator:has(+ .recipe-process.hidden),
-  .recipe-process.hidden + .separator { display:block; }
-}
 
 /* ---------- theme toggle ---------- */
 .theme-toggle {
@@ -452,10 +446,7 @@ footer {
     background:linear-gradient(135deg, rgba(24,24,28,.8), rgba(24,24,28,.64));
   }
   .inputsearch input::placeholder { color:var(--muted); }
-}
-
-/* dark: reflections read as smudges on dark glass — tone them right down */
-:root[data-theme="dark"] {
+  /* reflections read as smudges on dark glass — tone them right down */
   .recipe-card::after, .brand-mark::after { opacity:.22; }
   .recipe-card::before { display:none; }
   .recipe-img::after { opacity:.3; }
