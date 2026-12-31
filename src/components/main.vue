@@ -65,7 +65,7 @@ export default {
                <h2>{{ section.label }}</h2>
             </div>
             <div class="recipe-card-wrapper">
-               <RecipeCard v-for="recipe in section.recipes.filter(r => !r.draft)"
+               <RecipeCard v-for="recipe in section.recipes"
                            :key="recipe.title" :recipe="recipe" />
             </div>
          </div>
