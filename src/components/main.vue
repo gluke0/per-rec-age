@@ -3,6 +3,7 @@ import BackToTop from './views/backToTop.vue';
 import RecipeCard from './RecipeCard.vue';
 import { sections } from '../data/recipes.js';
 import { setCardExpanded } from '../js/cards.js';
+import { normalizeText } from '../js/text.js';
 
 export default {
    name: "Main",
@@ -17,8 +18,7 @@ export default {
    methods: {
       searchRecipes(){
          let searchInput = document.getElementById('searchInput');
-         let normalize = (str) => (str || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-         let tokens = normalize(searchInput?.value || this.searchText || '').split(/\s+/).filter(Boolean);
+         let tokens = normalizeText(searchInput?.value || this.searchText || '').split(/\s+/).filter(Boolean);
          let recipeCards = document.querySelectorAll('.recipe-card');
          recipeCards.forEach(card =>{
             if (!tokens.length){
@@ -27,7 +27,7 @@ export default {
             }
             let title = card.querySelector('.recipe-title h3')?.textContent || '';
             let ingredients = card.querySelector('.recipe-ingredients')?.textContent || '';
-            let haystack = normalize(title + ' ' + (card.getAttribute('data-recipe') || '') + ' ' + ingredients);
+            let haystack = normalizeText(title + ' ' + (card.getAttribute('data-recipe') || '') + ' ' + ingredients);
             const match = tokens.every(token => haystack.includes(token));
             card.classList.toggle('hidden', !match);
             if (!match && card.classList.contains('expand')) setCardExpanded(card, false);

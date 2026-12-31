@@ -1,4 +1,6 @@
 <script>
+import { badges } from '../data/badges.js';
+
 const images = import.meta.glob('../assets/food/**/*.webp', {
   eager: true, query: '?url', import: 'default',
 });
@@ -14,17 +16,13 @@ export default {
       return images[`../assets/food/${this.recipe.image}`];
     },
     searchTerms() {
-      const badgeWords = {
-        'leg-m': 'carne', 'leg-f': 'pesce', 'leg-veg': 'vegano',
-        'leg-v': 'vegetariano', 'leg-af': 'friggitrice ad aria',
-      };
       const singular = {
         Antipasti: 'antipasto', Primi: 'primo', Secondi: 'secondo',
         Contorni: 'contorno', Dolci: 'dolce',
       }[this.section] || '';
-      const badges = this.recipe.badges
-        .map(b => badgeWords[b.class.split(' ')[0]] || '').join(' ');
-      return `${this.recipe.keywords} ${this.section} ${singular} ${badges}`.trim();
+      const badgeWords = this.recipe.badges
+        .map(b => badges[b.class.split(' ')[0]]?.word || '').join(' ');
+      return `${this.recipe.keywords} ${this.section} ${singular} ${badgeWords}`.trim();
     },
   },
 };

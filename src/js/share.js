@@ -1,4 +1,5 @@
 import { setCardExpanded } from './cards.js';
+import { normalizeText } from './text.js';
 
 // Share the recipe as an image
 export function initShare(){
@@ -17,7 +18,7 @@ export function initShare(){
             hiddenDuringCapture.forEach(el => el.style.display = 'none');
 
             const title = (recipeCard.querySelector('.recipe-title h3')?.textContent || 'ricetta').trim();
-            const slug = title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'ricetta';
+            const slug = normalizeText(title).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'ricetta';
 
             const capture = async () => {
                 try {

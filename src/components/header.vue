@@ -1,12 +1,11 @@
 <script>
- 
+import { sections } from '../data/recipes.js';
+import { badges } from '../data/badges.js';
+
 export default{
    name: "Header",
    data(){
-      return{
-      }
-   },
-   components:{
+      return{ sections, badges }
    }
 };
 </script>
@@ -21,20 +20,8 @@ export default{
             </span>
          </a>
          <nav class="menu" aria-label="Categorie ricette">
-            <div class="starter">
-               <a href="#starter">Antipasti</a>
-            </div>
-            <div class="first">
-               <a href="#first">Primi</a>
-            </div>
-            <div class="main">
-               <a href="#mainfood">Secondi</a>
-            </div>
-            <div class="side">
-               <a href="#side">Contorni</a>
-            </div>
-            <div class="dessert">
-               <a href="#dessert">Dolci</a>
+            <div v-for="section in sections" :key="section.id">
+               <a :href="'#' + section.id">{{ section.label }}</a>
             </div>
             <button class="info-nav" type="button" aria-label="Apri legenda alimentare" title="Legenda alimentare">
                <i class="ri-information-line"></i>
@@ -51,20 +38,8 @@ export default{
                <i class="ri-close-line" aria-hidden="true"></i>
             </button>
             <div class="info-elements">
-               <div>
-                  <span>Carne:</span> <span class="leg-m">C</span>
-               </div>
-               <div>
-                  <span>Pesce:</span>  <span class="leg-f">P</span>
-               </div>
-               <div>
-                  <span>Vegano:</span> <span class="leg-veg">VEG</span>
-               </div>
-               <div>
-                  <span>Vegetariano:</span> <span class="leg-v">V</span>
-               </div>
-               <div>
-                  <span>Friggitrice ad aria:</span> <span class="leg-af">AF</span>
+               <div v-for="(badge, cls) in badges" :key="cls">
+                  <span>{{ badge.legend }}:</span> <span :class="cls">{{ badge.label }}</span>
                </div>
             </div>
          </div>
