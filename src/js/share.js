@@ -41,10 +41,7 @@ export function initShare(){
                     const canvas = await html2canvas(recipeCard, { scale: 3, useCORS: true, backgroundColor: document.documentElement.dataset.theme === 'dark' ? '#101013' : '#f6f0e3' });
                     canvas.toBlob(blob =>{
                         if (!blob) return;
-                        const file = new File([blob], `${slug}.jpg`, { type: 'image/jpeg' });
-                        if (navigator.canShare && navigator.canShare({ files: [file] })) {
-                            navigator.share({ files: [file], title }).catch(() =>{});
-                        } else {
+                        const download = () => {
                             const link = document.createElement('a');
                             link.href = URL.createObjectURL(blob);
                             link.download = `${slug}.jpg`;
@@ -52,6 +49,18 @@ export function initShare(){
                             link.click();
                             link.remove();
                             setTimeout(() => URL.revokeObjectURL(link.href), 4000);
+                        };
+                        const file = new File([blob], `${slug}.jpg`, { type: 'image/jpeg' });
+                        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                            // capture is async, so the tap's user-activation may
+                            // have expired: share() then rejects — fall back to
+                            // a download instead of doing nothing. AbortError
+                            // means the user closed the sheet: respect that.
+                            navigator.share({ files: [file], title }).catch(err =>{
+                                if (err?.name !== 'AbortError') download();
+                            });
+                        } else {
+                            download();
                         }
                     }, 'image/jpeg', 0.88);
                 } catch (error) {
