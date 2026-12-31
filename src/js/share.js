@@ -2,11 +2,14 @@ import { setCardExpanded } from './cards.js';
 import { normalizeText } from './text.js';
 
 // Share the recipe as an image
+let lastShareAt = 0;
 export function initShare(){
     document.querySelectorAll('.share-btn').forEach(button =>{
         button.addEventListener('click', (e) => {
             e.stopPropagation();
             if (button.dataset.capturing) return;
+            if (Date.now() - lastShareAt < 3000) return;
+            lastShareAt = Date.now();
             const recipeCard = e.target.closest('.recipe-card');
             if (!recipeCard) return;
             button.dataset.capturing = 'true';
@@ -55,9 +58,9 @@ export function initShare(){
                               .recipe-img::after, .recipe-info-details span::after { display:none !important; }
                               .recipe-img { background:transparent !important; border:none !important; box-shadow:none !important; }
                               .separator { background:${dark ? 'rgba(255,255,255,.12)' : 'rgba(35,26,17,.12)'} !important; }
-                              .recipe-img { aspect-ratio:auto !important; height:320px !important; }
+                              .recipe-img { aspect-ratio:auto !important; height:380px !important; }
                               .recipe-info-details span { box-shadow:none !important; backdrop-filter:none !important; }
-                              .recipe-img img { width:100% !important; height:100% !important; object-fit:cover !important; transform:scale(1.35) !important; }
+                              .recipe-img img { width:100% !important; height:100% !important; object-fit:cover !important; transform:scale(1.12) !important; }
                               .leg-m { background:#a03d28 !important; }
                               .leg-f { background:#2e6b80 !important; }
                               .leg-veg { background:#7d9c2e !important; }
@@ -85,7 +88,7 @@ export function initShare(){
                             // a download instead of doing nothing. AbortError
                             // means the user closed the sheet: respect that.
                             navigator.share({ files: [file], title }).catch(err =>{
-                                if (err?.name !== 'AbortError') download();
+                                if (err?.name === 'NotAllowedError') download();
                             });
                         } else {
                             download();
