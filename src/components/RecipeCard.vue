@@ -5,17 +5,33 @@ const images = import.meta.glob('../assets/food/**/*.webp', {
 
 export default {
   name: 'RecipeCard',
-  props: { recipe: { type: Object, required: true } },
+  props: {
+    recipe: { type: Object, required: true },
+    section: { type: String, default: '' },
+  },
   computed: {
     imageUrl() {
       return images[`../assets/food/${this.recipe.image}`];
+    },
+    searchTerms() {
+      const badgeWords = {
+        'leg-m': 'carne', 'leg-f': 'pesce', 'leg-veg': 'vegano',
+        'leg-v': 'vegetariano', 'leg-af': 'friggitrice ad aria',
+      };
+      const singular = {
+        Antipasti: 'antipasto', Primi: 'primo', Secondi: 'secondo',
+        Contorni: 'contorno', Dolci: 'dolce',
+      }[this.section] || '';
+      const badges = this.recipe.badges
+        .map(b => badgeWords[b.class.split(' ')[0]] || '').join(' ');
+      return `${this.recipe.keywords} ${this.section} ${singular} ${badges}`.trim();
     },
   },
 };
 </script>
 
 <template>
-  <div class="recipe-card" :data-recipe="recipe.keywords">
+  <div class="recipe-card" :data-recipe="searchTerms">
     <div class="recipe-title">
       <h3>{{ recipe.title }}</h3>
     </div>
