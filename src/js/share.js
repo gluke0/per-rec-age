@@ -87,7 +87,7 @@ export function initShare(){
                             // have expired: share() then rejects — fall back to
                             // a download instead of doing nothing. AbortError
                             // means the user closed the sheet: respect that.
-                            navigator.share({ files: [file], title }).catch(err =>{
+                            navigator.share({ files: [file] }).catch(err =>{
                                 if (err?.name === 'NotAllowedError') download();
                             });
                         } else {
