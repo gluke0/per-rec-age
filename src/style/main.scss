@@ -277,8 +277,10 @@ section { scroll-margin-top:110px; }
   display:grid; place-items:center; width:34px; height:34px; padding:0;
   border-radius:13px; border:1px solid rgba(var(--glass-rgb), calc(.7 * var(--glass-a)));
   @include glass-button(.9, .5, 10px, (inset 0 1px 1px rgba(var(--glass-rgb), calc(.95 * var(--glass-a))), 0 8px 20px rgba(var(--shadow-rgb),.25))); font-size:16px;
-  transition:transform .2s ease, background .2s ease, color .2s ease;
+  transition:transform .2s ease, background .2s ease, color .2s ease, opacity .2s ease, visibility .2s;
+  opacity:0; pointer-events:none; visibility:hidden;
 }
+.recipe-card.expand .share-btn { opacity:1; pointer-events:auto; visibility:visible; }
 .share-btn:hover { transform:translateY(-2px) scale(1.06); background:linear-gradient(135deg, var(--tomato), var(--tomato-deep)); color:#fff; border-color:rgba(255,255,255,.5); }
 .share-btn:active { transform:scale(.94); }
 .recipe-info-details span,.leg-m,.leg-f,.leg-veg,.leg-v,.leg-af {
