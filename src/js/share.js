@@ -55,7 +55,9 @@ export function initShare(){
                                 border:none !important;
                                 box-shadow:none !important; backdrop-filter:none !important; }
                               .recipe-card::before, .recipe-card::after,
-                              .recipe-img::after, .recipe-info-details span::after { display:none !important; }
+                              .recipe-img::after, .recipe-info-details span::after {
+                                content:none !important; display:none !important;
+                                background:none !important; opacity:0 !important; }
                               .recipe-img { background:transparent !important; border:none !important; box-shadow:none !important; }
                               .separator { background:${dark ? 'rgba(255,255,255,.12)' : 'rgba(35,26,17,.12)'} !important; }
                               .recipe-img { aspect-ratio:auto !important; height:460px !important; }
