@@ -51,15 +51,15 @@ export function initShare(){
                         onclone: (doc) => {
                             const style = doc.createElement('style');
                             style.textContent = `
-                              .recipe-card { width:560px !important; background:${dark ? '#1a1a1f' : '#fffaf0'} !important;
-                                border:1px solid ${dark ? 'rgba(255,255,255,.14)' : 'rgba(35,26,17,.12)'} !important;
+                              .recipe-card { width:560px !important; background:${dark ? '#101013' : '#f6f0e3'} !important;
+                                border:none !important;
                                 box-shadow:none !important; backdrop-filter:none !important; }
                               .recipe-card::before, .recipe-card::after,
                               .recipe-img::after, .recipe-info-details span::after { display:none !important; }
                               .recipe-img { background:transparent !important; border:none !important; box-shadow:none !important; }
                               .separator { background:${dark ? 'rgba(255,255,255,.12)' : 'rgba(35,26,17,.12)'} !important; }
                               .recipe-img { aspect-ratio:auto !important; height:460px !important; }
-                              .recipe-info-details span { box-shadow:none !important; backdrop-filter:none !important; }
+                              .recipe-info-details span { box-shadow:none !important; backdrop-filter:none !important; border:none !important; }
                               .recipe-img img { width:100% !important; height:100% !important; object-fit:cover !important; transform:scale(1) !important; }
                               .leg-m { background:#a03d28 !important; }
                               .leg-f { background:#2e6b80 !important; }
