@@ -30,6 +30,7 @@ export function initCards(){
         closeBtn.addEventListener('click', (e) =>{
             e.stopPropagation();
             setCardExpanded(card, false);
+            card.focus();
         });
         card.appendChild(closeBtn);
 
@@ -43,7 +44,13 @@ export function initCards(){
             if (e.target !== card) return;
             if (e.key === 'Enter' || e.key === ' '){
                 e.preventDefault();
-                setCardExpanded(card, !card.classList.contains('expand'));
+                const expand = !card.classList.contains('expand');
+                if (expand){
+                    document.querySelectorAll('.recipe-card.expand').forEach(other =>{
+                        if (other !== card) setCardExpanded(other, false);
+                    });
+                }
+                setCardExpanded(card, expand);
             }
         });
     });
@@ -60,6 +67,7 @@ export function initCards(){
         if (e.key !== 'Escape') return;
         document.querySelectorAll('.recipe-card.expand').forEach(card =>{
             setCardExpanded(card, false);
+            if (card.contains(document.activeElement)) card.focus();
         });
     });
 }

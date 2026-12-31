@@ -2,6 +2,7 @@
 import BackToTop from './views/backToTop.vue';
 import RecipeCard from './RecipeCard.vue';
 import { sections } from '../data/recipes.js';
+import { setCardExpanded } from '../js/cards.js';
 
 export default {
    name: "Main",
@@ -27,7 +28,9 @@ export default {
             let title = card.querySelector('.recipe-title h3')?.textContent || '';
             let ingredients = card.querySelector('.recipe-ingredients')?.textContent || '';
             let haystack = normalize(title + ' ' + (card.getAttribute('data-recipe') || '') + ' ' + ingredients);
-            card.classList.toggle('hidden', !tokens.every(token => haystack.includes(token)));
+            const match = tokens.every(token => haystack.includes(token));
+            card.classList.toggle('hidden', !match);
+            if (!match && card.classList.contains('expand')) setCardExpanded(card, false);
          });
          // hide category sections left with no matching recipes
          document.querySelectorAll('main.main-wrapper > section[id]').forEach(section =>{

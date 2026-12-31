@@ -17,7 +17,7 @@ export function initShare(){
             hiddenDuringCapture.forEach(el => el.style.display = 'none');
 
             const title = (recipeCard.querySelector('.recipe-title h3')?.textContent || 'ricetta').trim();
-            const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'ricetta';
+            const slug = title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'ricetta';
 
             const capture = async () => {
                 try {
@@ -29,6 +29,7 @@ export function initShare(){
                         : new Promise(resolve => {
                             img.addEventListener('load', resolve, { once: true });
                             img.addEventListener('error', resolve, { once: true });
+                            setTimeout(resolve, 3000);
                           });
                     // html2canvas is heavy: load it on first share tap, not upfront
                     const [{ default: html2canvas }] = await Promise.all([
