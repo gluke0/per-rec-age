@@ -38,7 +38,27 @@ export function initShare(){
                         document.fonts.ready,
                         imgReady
                     ]);
-                    const canvas = await html2canvas(recipeCard, { scale: 3, useCORS: true, backgroundColor: document.documentElement.dataset.theme === 'dark' ? '#101013' : '#f6f0e3' });
+                    const dark = document.documentElement.dataset.theme === 'dark';
+                    const canvas = await html2canvas(recipeCard, {
+                        scale: 3, useCORS: true,
+                        backgroundColor: dark ? '#101013' : '#f6f0e3',
+                        // html2canvas can't render backdrop-filter glass: it
+                        // flattens it into gray slabs. Restyle the clone into
+                        // a clean solid card instead.
+                        onclone: (doc) => {
+                            const style = doc.createElement('style');
+                            style.textContent = `
+                              .recipe-card { width:560px !important; background:${dark ? '#1a1a1f' : '#fffaf0'} !important;
+                                border:1px solid ${dark ? 'rgba(255,255,255,.14)' : 'rgba(35,26,17,.12)'} !important;
+                                box-shadow:none !important; backdrop-filter:none !important; }
+                              .recipe-card::before, .recipe-card::after,
+                              .recipe-img::after, .recipe-info-details span::after { display:none !important; }
+                              .recipe-img { background:transparent !important; border:none !important; box-shadow:none !important; }
+                              .separator { background:${dark ? 'rgba(255,255,255,.12)' : 'rgba(35,26,17,.12)'} !important; }
+                            `;
+                            doc.head.appendChild(style);
+                        },
+                    });
                     canvas.toBlob(blob =>{
                         if (!blob) return;
                         const download = () => {
