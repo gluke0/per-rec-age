@@ -453,3 +453,8 @@ footer {
   .recipe-card::before { display:none; }
   .recipe-img::after { opacity:.3; }
 }
+
+/* share capture: no glass shine/specular in the exported image */
+.recipe-card.capturing::before, .recipe-card.capturing::after,
+.recipe-card.capturing .recipe-img::after,
+.recipe-card.capturing .recipe-info-details span::after { display:none !important; }

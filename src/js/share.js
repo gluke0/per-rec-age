@@ -17,6 +17,7 @@ export function initShare(){
             // capture the whole recipe: expand collapsed cards temporarily
             const wasExpanded = recipeCard.classList.contains('expand');
             if (!wasExpanded) setCardExpanded(recipeCard, true, false);
+            recipeCard.classList.add('capturing');
             const hiddenDuringCapture = recipeCard.querySelectorAll('.share-btn, .close-card-btn');
             hiddenDuringCapture.forEach(el => el.style.display = 'none');
 
@@ -100,6 +101,7 @@ export function initShare(){
                     console.error('Error generating image:', error);
                 } finally {
                     delete button.dataset.capturing;
+                    recipeCard.classList.remove('capturing');
                     hiddenDuringCapture.forEach(el => el.style.display = '');
                     if (!wasExpanded) setCardExpanded(recipeCard, false, false);
                 }
