@@ -434,7 +434,11 @@ section { scroll-margin-top:110px; }
 .theme-toggle .ri-sun-line { display:none; }
 :root[data-theme="dark"] .theme-toggle .ri-sun-line { display:block; }
 :root[data-theme="dark"] .theme-toggle .ri-moon-line { display:none; }
-@media (max-width:600px) { .theme-toggle { margin-left:auto; } }
+@media (max-width:600px) {
+  .header-inner { position:relative; }
+  .theme-toggle { position:absolute; top:0; right:0; }
+  .menu a { padding:9px 10px; }
+}
 
 /* dark polish: deeper glass, header stays readable over bright cards */
 :root[data-theme="dark"] {
@@ -454,14 +458,15 @@ section { scroll-margin-top:110px; }
 .recipe-card.capturing .recipe-info-details span::after { display:none !important; }
 
 /* badge filter chips under the search */
-.badge-chips { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; padding:0 20px 26px; margin-top:-18px; }
+.badge-chips { display:flex; flex-wrap:wrap; gap:6px; justify-content:center; padding:0 20px 26px; margin-top:-18px; }
 .badge-chip {
-  display:inline-flex; align-items:center; gap:7px; padding:7px 14px 7px 8px;
+  display:inline-flex; align-items:center; gap:6px; padding:5px 11px 5px 6px;
   border-radius:999px; border:1px solid var(--stroke); cursor:pointer;
-  font-size:13px; font-weight:600; color:var(--ink-soft);
+  font-size:12px; font-weight:600; color:var(--ink-soft);
   @include glass-button(.7, .35, 12px, (inset 0 1px 1px rgba(var(--glass-rgb), calc(.8 * var(--glass-a))), 0 4px 14px rgba(var(--warm),.1)));
   transition:transform .2s ease, background .2s ease, color .2s ease;
 }
 .badge-chip:hover { transform:translateY(-1px); }
 .badge-chip.active { background:linear-gradient(135deg, var(--tomato), var(--tomato-deep)); color:#fff; border-color:transparent; }
 @media print { .badge-chips { display:none !important; } }
+.badge-chip > span { transform:scale(.85); }
