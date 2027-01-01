@@ -16,7 +16,7 @@ export default{
          <a class="brand" href="#top" aria-label="Torna all'inizio">
             <span class="brand-mark">C</span>
             <span>
-               <strong>Cheffy</strong>
+               <h1>Cheffy</h1>
             </span>
          </a>
          <nav class="menu" aria-label="Categorie ricette">
