@@ -9,20 +9,16 @@ export default {
   name: 'RecipeCard',
   props: {
     recipe: { type: Object, required: true },
-    section: { type: String, default: '' },
+    section: { type: Object, default: () => ({}) },
   },
   computed: {
     imageUrl() {
       return images[`../assets/food/${this.recipe.image}`];
     },
     searchTerms() {
-      const singular = {
-        Antipasti: 'antipasto', Primi: 'primo', Secondi: 'secondo',
-        Contorni: 'contorno', Dolci: 'dolce',
-      }[this.section] || '';
       const badgeWords = this.recipe.badges
         .map(b => badges[b.class.split(' ')[0]]?.word || '').join(' ');
-      return `${this.recipe.keywords} ${this.section} ${singular} ${badgeWords}`.trim();
+      return `${this.recipe.keywords} ${this.section.label || ''} ${this.section.singular || ''} ${badgeWords}`.trim();
     },
   },
 };

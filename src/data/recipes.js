@@ -5,6 +5,7 @@ export const sections = [
   {
     "id": "starter",
     "label": "Antipasti",
+    "singular": "antipasto",
     "recipes": [
       {
         "title": "Antipasto Rosso",
@@ -13,7 +14,7 @@ export const sections = [
         "alt": "Antipasto Rosso",
         "badges": [
           {
-            "class": "leg-f inf-r-mar",
+            "class": "leg-f",
             "label": "P"
           }
         ],
@@ -40,7 +41,7 @@ export const sections = [
         "alt": "Patè Di Vitello",
         "badges": [
           {
-            "class": "leg-m inf-r-mar",
+            "class": "leg-m",
             "label": "C"
           }
         ],
@@ -87,7 +88,7 @@ export const sections = [
         "alt": "Tarte Tatin Cipolla",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -124,11 +125,11 @@ export const sections = [
         "alt": "Uovo Fondente",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           },
           {
-            "class": "leg-af inf-r-mar",
+            "class": "leg-af",
             "label": "AF"
           }
         ],
@@ -154,6 +155,7 @@ export const sections = [
   {
     "id": "first",
     "label": "Primi",
+    "singular": "primo",
     "recipes": [
       {
         "title": "Insalata Di Farro",
@@ -162,7 +164,7 @@ export const sections = [
         "alt": "Insalata Di Farro",
         "badges": [
           {
-            "class": "leg-f inf-r-mar",
+            "class": "leg-f",
             "label": "P"
           }
         ],
@@ -201,7 +203,7 @@ export const sections = [
         "alt": "Lasagne Al Pesto",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -241,7 +243,7 @@ export const sections = [
         "alt": "Pasta Con Bottarga",
         "badges": [
           {
-            "class": "leg-f inf-r-mar",
+            "class": "leg-f",
             "label": "P"
           }
         ],
@@ -275,7 +277,7 @@ export const sections = [
         "alt": "Pasta GBP",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -306,6 +308,7 @@ export const sections = [
   {
     "id": "mainfood",
     "label": "Secondi",
+    "singular": "secondo",
     "recipes": [
       {
         "title": "Feta In Pasta Fillo",
@@ -314,11 +317,11 @@ export const sections = [
         "alt": "Feta Con Pasta Fillo",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           },
           {
-            "class": "leg-af inf-r-mar",
+            "class": "leg-af",
             "label": "AF"
           }
         ],
@@ -353,11 +356,11 @@ export const sections = [
         "alt": "Mozzarella In Carrozza",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           },
           {
-            "class": "leg-af inf-r-mar",
+            "class": "leg-af",
             "label": "AF"
           }
         ],
@@ -397,7 +400,7 @@ export const sections = [
         "alt": "Pollo Saporito PAZ",
         "badges": [
           {
-            "class": "leg-m inf-r-mar",
+            "class": "leg-m",
             "label": "C"
           }
         ],
@@ -431,7 +434,7 @@ export const sections = [
         "alt": "Salmone Saporito In Padella",
         "badges": [
           {
-            "class": "leg-f inf-r-mar",
+            "class": "leg-f",
             "label": "P"
           }
         ],
@@ -467,7 +470,7 @@ export const sections = [
         "alt": "Tonno Teriyaki",
         "badges": [
           {
-            "class": "leg-f inf-r-mar",
+            "class": "leg-f",
             "label": "P"
           }
         ],
@@ -496,6 +499,7 @@ export const sections = [
   {
     "id": "side",
     "label": "Contorni",
+    "singular": "contorno",
     "recipes": [
       {
         "title": "Pane Pita Libanese",
@@ -504,7 +508,7 @@ export const sections = [
         "alt": "Pane Pita Libanese",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -542,11 +546,11 @@ export const sections = [
         "alt": "Polenta Croccante",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           },
           {
-            "class": "leg-af inf-r-mar",
+            "class": "leg-af",
             "label": "AF"
           }
         ],
@@ -571,15 +575,15 @@ export const sections = [
         "alt": "Pomodorini Confit",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           },
           {
-            "class": "leg-veg inf-r-mar",
+            "class": "leg-veg",
             "label": "VEG"
           },
           {
-            "class": "leg-af inf-r-mar",
+            "class": "leg-af",
             "label": "AF"
           }
         ],
@@ -613,11 +617,11 @@ export const sections = [
         "alt": "Radicchio Forno",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           },
           {
-            "class": "leg-veg inf-r-mar",
+            "class": "leg-veg",
             "label": "VEG"
           }
         ],
@@ -646,6 +650,7 @@ export const sections = [
   {
     "id": "dessert",
     "label": "Dolci",
+    "singular": "dolce",
     "recipes": [
       {
         "title": "Gelato Ai Datteri",
@@ -654,7 +659,7 @@ export const sections = [
         "alt": "Gelato Ai Datteri",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -685,15 +690,15 @@ export const sections = [
         "alt": "Mela CC",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           },
           {
-            "class": "leg-veg inf-r-mar",
+            "class": "leg-veg",
             "label": "VEG"
           },
           {
-            "class": "leg-af inf-r-mar",
+            "class": "leg-af",
             "label": "AF"
           }
         ],
@@ -721,11 +726,11 @@ export const sections = [
         "alt": "Mela Ripiena Di Frutta Secca",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           },
           {
-            "class": "leg-af inf-r-mar",
+            "class": "leg-af",
             "label": "AF"
           }
         ],
@@ -759,11 +764,11 @@ export const sections = [
         "alt": "Sbrisolona Vegana",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           },
           {
-            "class": "leg-veg inf-r-mar",
+            "class": "leg-veg",
             "label": "VEG"
           }
         ],
@@ -805,7 +810,7 @@ export const sections = [
         "alt": "Sigari di Pasta Fillo",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -840,7 +845,7 @@ export const sections = [
         "alt": "Torta Al Cocco",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -877,7 +882,7 @@ export const sections = [
         "alt": "Torta Al Cioccolato",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -913,7 +918,7 @@ export const sections = [
         "alt": "Torta Mars",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -941,7 +946,7 @@ export const sections = [
         "alt": "Torta Sbrisolona",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],

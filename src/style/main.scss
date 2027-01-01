@@ -295,7 +295,6 @@ section { scroll-margin-top:110px; }
   content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none;
   background:linear-gradient(180deg, rgba(255,255,255,.4), transparent 55%);
 }
-.inf-r-mar { margin-right:2px; }
 .leg-m { background:linear-gradient(135deg,#b6543f,#8e2f1e); }
 .leg-f { background:linear-gradient(135deg,#3f88a0,#235a6b); }
 .leg-veg { background:linear-gradient(135deg,#93b344,#677d22); }
@@ -333,7 +332,7 @@ section { scroll-margin-top:110px; }
 .recipe-card.expand .cook-details { animation:rise .45s cubic-bezier(.2,.8,.3,1) both; }
 @keyframes rise { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:none; } }
 
-/* ---------- back to top + footer ---------- */
+/* ---------- back to top ---------- */
 .back-to-top {
   position:fixed; right:24px; bottom:24px; z-index:15;
   display:grid; place-items:center; width:52px; height:52px; border-radius:50%;
@@ -350,11 +349,6 @@ section { scroll-margin-top:110px; }
 .back-to-top.visible { opacity:1; pointer-events:auto; }
 .back-to-top:hover { transform:translateY(-4px) scale(1.07); box-shadow:inset 0 1px 1px rgba(var(--glass-rgb), calc(.6 * var(--glass-a))), 0 26px 56px rgba(200,69,31,.55); }
 .back-to-top:active { transform:scale(.95); }
-footer {
-  margin:20px auto 26px; width:min(1180px, calc(100% - 24px));
-  padding:30px 28px; border-radius:26px; text-align:center;
-  @include glass(.55, 24px);
-}
 
 /* ---------- responsive ---------- */
 @media (max-width:1100px) {
@@ -402,7 +396,7 @@ footer {
 /* ---------- print: full recipes, no chrome ---------- */
 @media print {
   :root { @include light-vars; }
-  .site-header, .inputsearch, .share-btn, .back-to-top, footer, .no-results, .close-card-btn { display:none !important; }
+  .site-header, .inputsearch, .share-btn, .back-to-top, .no-results, .close-card-btn { display:none !important; }
   body { background:#fff; }
   .recipe-card-wrapper { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .recipe-card { break-inside:avoid; box-shadow:none; }

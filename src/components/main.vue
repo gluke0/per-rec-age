@@ -69,7 +69,7 @@ export default {
             </div>
             <div class="recipe-card-wrapper">
                <RecipeCard v-for="recipe in section.recipes"
-                           :key="recipe.title" :recipe="recipe" :section="section.label" />
+                           :key="recipe.title" :recipe="recipe" :section="section" />
             </div>
          </div>
       </section>

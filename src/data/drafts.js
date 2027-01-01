@@ -13,7 +13,7 @@ export const draftSections = [
         "alt": "Salame Di Tonno",
         "badges": [
           {
-            "class": "leg-f inf-r-mar",
+            "class": "leg-f",
             "label": "P"
           }
         ],
@@ -42,7 +42,7 @@ export const draftSections = [
         "alt": "Crostata",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -72,7 +72,7 @@ export const draftSections = [
         "alt": "Crostata-2",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -107,7 +107,7 @@ export const draftSections = [
         "alt": "Tiramisu",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
@@ -131,7 +131,7 @@ export const draftSections = [
         "alt": "Torta Di Rose",
         "badges": [
           {
-            "class": "leg-v inf-r-mar",
+            "class": "leg-v",
             "label": "V"
           }
         ],
