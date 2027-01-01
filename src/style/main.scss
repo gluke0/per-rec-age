@@ -436,7 +436,7 @@ section { scroll-margin-top:110px; }
 :root[data-theme="dark"] .theme-toggle .ri-moon-line { display:none; }
 @media (max-width:600px) {
   .header-inner { position:relative; }
-  .theme-toggle { position:absolute; top:0; right:0; }
+  .theme-toggle { position:absolute; top:15px; right:16px; }
   .menu a { padding:9px 10px; }
 }
 
