@@ -25,7 +25,7 @@ export default {
 </script>
 
 <template>
-  <div class="recipe-card" :data-recipe="searchTerms">
+  <div class="recipe-card" :data-recipe="searchTerms" :data-badges="recipe.badges.map(b => b.class).join(' ')">
     <div class="recipe-title">
       <h3>{{ recipe.title }}</h3>
     </div>
